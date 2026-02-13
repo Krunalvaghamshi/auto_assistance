@@ -1,0 +1,58 @@
+2025-12-09 16:27:55,564 - WARNING - No target files found
+2025-12-09 16:28:32,637 - WARNING - Fugitive Added: IMG-20251023-WA0431
+2025-12-09 16:28:32,637 - WARNING - Fugitive Detection ENABLED - Searching for: IMG-20251023-WA0431
+2025-12-09 16:29:01,698 - WARNING - Camera 0 started successfully
+2025-12-09 16:29:02,752 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - IMG-20251023-WA0431 - Playing 15s alert! (confidence: 0.569)
+2025-12-09 16:29:02,765 - WARNING - Saved 1 log entries to logs\events.csv
+2025-12-09 16:29:02,765 - WARNING - [FUGITIVE DETECTED] !!! IMG-20251023-WA0431 FIRST APPEARANCE logged - Snapshot captured (confidence: 0.569)
+2025-12-09 16:29:19,404 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - IMG-20251023-WA0431 - Playing 15s alert! (confidence: 0.653)
+2025-12-09 16:29:24,212 - WARNING - Fugitive Removed
+2025-12-09 16:30:48,513 - WARNING - Loaded 1 guards
+2025-12-09 16:32:20,559 - WARNING - Loaded 2 guards
+2025-12-09 16:32:42,530 - WARNING - Loaded 1 guards
+2025-12-09 16:32:42,530 - WARNING - Guard removed: k (Face image (profiles))
+2025-12-09 16:33:10,631 - WARNING - Initiating graceful shutdown...
+2025-12-09 16:33:11,131 - WARNING - Shutdown complete
+2025-12-09 16:37:14,464 - WARNING - Loaded 1 guards
+2025-12-09 16:37:51,484 - WARNING - Camera 0 started successfully
+2025-12-09 16:38:23,325 - WARNING - Camera 0 started successfully
+2025-12-09 16:39:01,666 - WARNING - REAL-TIME language switched to: English (NO RESTART NEEDED)
+2025-12-09 16:39:43,255 - WARNING - Failed to read frame, attempting recovery...
+2025-12-09 16:39:43,788 - ERROR - Failed to recover after 10 retries, attempting reconnect...
+2025-12-09 16:40:06,717 - WARNING - Switched to Camera 1 - Restarting video feed
+2025-12-09 16:40:23,245 - WARNING - Fugitive Added: target_krunal_face
+2025-12-09 16:40:23,246 - WARNING - Fugitive Detection ENABLED - Searching for: target_krunal_face
+2025-12-09 16:40:24,241 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - target_krunal_face - Playing 15s alert! (confidence: 0.835)
+2025-12-09 16:40:24,251 - WARNING - Saved 1 log entries to logs\events.csv
+2025-12-09 16:40:24,255 - WARNING - [FUGITIVE DETECTED] !!! target_krunal_face FIRST APPEARANCE logged - Snapshot captured (confidence: 0.835)
+2025-12-09 16:40:40,585 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - target_krunal_face - Playing 15s alert! (confidence: 0.755)
+2025-12-09 16:40:47,973 - WARNING - Fugitive Removed
+2025-12-09 16:41:05,123 - WARNING - Failed to read frame, attempting recovery...
+2025-12-09 16:41:05,649 - ERROR - Failed to recover after 10 retries, attempting reconnect...
+2025-12-09 16:41:44,595 - WARNING - Switched to Camera 0 - Restarting video feed
+2025-12-09 16:42:00,651 - WARNING - Fugitive Added: target_krunal_face
+2025-12-09 16:42:00,651 - WARNING - Fugitive Detection ENABLED - Searching for: target_krunal_face
+2025-12-09 16:42:01,995 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - target_krunal_face - Playing 15s alert! (confidence: 0.691)
+2025-12-09 16:42:19,335 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - target_krunal_face - Playing 15s alert! (confidence: 0.347)
+2025-12-09 16:42:23,258 - WARNING - Initiating graceful shutdown...
+2025-12-09 16:42:23,654 - WARNING - Shutdown complete
+2025-12-09 16:48:28,092 - WARNING - No target files found
+2025-12-09 16:49:00,210 - WARNING - Camera 0 started successfully
+2025-12-09 16:49:12,160 - WARNING - REAL-TIME language switched to: English (NO RESTART NEEDED)
+2025-12-09 16:50:08,787 - WARNING - Loaded 1 guards
+2025-12-09 16:50:24,959 - WARNING - [OK] Tracking initialized for 1 targets (Pose Buffer: 12 frames)
+2025-12-09 16:50:26,066 - WARNING - [DETECTED] OK kr identified & tracking (confidence: 0.838, distance: 0.162, bbox: 155x154 px)
+2025-12-09 16:50:28,530 - WARNING - [TRACKING START] Identifying and tracking: kr | Action: Hands Up
+2025-12-09 16:51:17,715 - WARNING - [GHOST REMOVED] kr: Body detected but no face in area + low pose confidence - likely ghost
+2025-12-09 16:51:31,223 - WARNING - [DETECTED] OK kr identified & tracking (confidence: 0.510, distance: 0.490, bbox: 129x129 px)
+2025-12-09 16:51:31,789 - WARNING - [GHOST REMOVED] kr: Body detected but no face in area + low pose confidence - likely ghost
+2025-12-09 16:51:34,249 - WARNING - [DETECTED] OK kr identified & tracking (confidence: 0.640, distance: 0.360, bbox: 129x129 px)
+2025-12-09 16:51:45,238 - WARNING - Fugitive Added: target_kr_face
+2025-12-09 16:51:45,242 - WARNING - Fugitive Detection ENABLED - Searching for: target_kr_face
+2025-12-09 16:51:46,203 - WARNING - [FUGITIVE ALERT] !!! FUGITIVE DETECTED - target_kr_face - Playing 15s alert! (confidence: 0.825)
+2025-12-09 16:51:46,212 - WARNING - Saved 1 log entries to logs\events.csv
+2025-12-09 16:51:46,212 - WARNING - [FUGITIVE DETECTED] !!! target_kr_face FIRST APPEARANCE logged - Snapshot captured (confidence: 0.825)
+2025-12-09 16:51:51,487 - WARNING - [TRACKING STOP] Stopped monitoring: kr
+2025-12-09 16:51:57,249 - WARNING - Fugitive Removed
+2025-12-09 16:52:04,510 - WARNING - Initiating graceful shutdown...
+2025-12-09 16:52:05,003 - WARNING - Shutdown complete
